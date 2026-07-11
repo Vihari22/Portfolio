@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vihari Reddy Aleti — Data & Analytics Engineer</title>
+  <meta name="description" content="Portfolio of Vihari Reddy Aleti — Data Analyst & Analytics Engineer specializing in SQL, Python, cloud data pipelines, and BI dashboards." />
+
+  <!-- Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (data/labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ BACKGROUND CANVAS (data-node network, drawn behind everything) ============ -->
+  <canvas id="network-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============ SKIP LINK FOR ACCESSIBILITY ============ -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#hero" class="nav__logo" aria-label="Back to top">
+        <span class="nav__logo-bracket">&lt;</span>Data Analyst<span class="nav__logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link" data-nav>Objective</a></li>
+        <li><a href="#skills" class="nav__link" data-nav>Stack</a></li>
+        <li><a href="#projects" class="nav__link" data-nav>Projects</a></li>
+        <li><a href="#journey" class="nav__link" data-nav>Journey</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta" data-nav>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__inner container">
+        <h1 class="hero__name">
+          Vihari Reddy <span class="hero__name-accent">Aleti</span>
+        </h1>
+
+        <p class="hero__role mono">
+          <span id="typed-role">Data Analyst</span><span class="hero__cursor" aria-hidden="true">|</span>
+        </p>
+
+        <p class="hero__summary">
+          I turn raw, messy datasets into decisions — building SQL &amp; Python pipelines,
+          statistical models, and BI dashboards that hold up under real business scrutiny.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">
+            View Projects
+          </a>
+          <a href="mailto:viharireddy2@gmail.com" class="btn btn--ghost">
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Live metric strip pulled from real project outcomes -->
+        <dl class="hero__stats" aria-label="Career highlights">
+          <div class="hero__stat">
+            <dt class="mono">records analyzed</dt>
+            <dd data-count="60" data-suffix="K+">0</dd>
+          </div>
+          <div class="hero__stat">
+            <dt class="mono">manual reporting cut</dt>
+            <dd data-count="40" data-suffix="%">0</dd>
+          </div>
+          <div class="hero__stat">
+            <dt class="mono">revenue from top segment</dt>
+            <dd data-count="80" data-suffix="%">0</dd>
+          </div>
+          <div class="hero__stat">
+            <dt class="mono">core tools mastered</dt>
+            <dd data-count="12" data-suffix="+">0</dd>
+          </div>
+        </dl>
+      </div>
+
+      <a href="#about" class="hero__scroll-cue" aria-label="Scroll to content">
+        <span class="mono">scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT / OBJECTIVE ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section__eyebrow mono">01 — objective</p>
+        <h2 class="section__title">Query first, opinion second.</h2>
+
+        <div class="about__grid">
+          <p class="about__text reveal">
+            I'm a Master's graduate in Information Technology with hands-on experience in
+            data‑driven consulting. My work sits at the intersection of engineering and analysis —
+            I build the pipeline that gets the data clean, then the model or dashboard that makes it
+            useful. Comfortable moving between SQL, Python, and cloud tooling to analyze complex
+            datasets, surface actionable insight, and support decisions with evidence instead of guesswork.
+          </p>
+
+          <div class="about__focus reveal">
+            <h3 class="mono about__focus-title">core focus</h3>
+            <ul class="about__focus-list">
+              <li><span class="about__focus-dot"></span>Data cleaning &amp; exploratory analysis (EDA)</li>
+              <li><span class="about__focus-dot"></span>KPI design &amp; business‑metrics reporting</li>
+              <li><span class="about__focus-dot"></span>ETL pipeline design &amp; data validation</li>
+              <li><span class="about__focus-dot"></span>Translating data into measurable outcomes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <p class="section__eyebrow mono">02 — stack</p>
+        <h2 class="section__title">The toolkit behind the numbers</h2>
+        <p class="section__lede reveal">
+          Every module below is a tool I reach for in production — not a list of buzzwords.
+        </p>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Skill modules are populated statically here; each is one resume skill category -->
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">SELECT</span>
+              <h3>Languages</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>Python</li><li>SQL</li><li>R</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">GROUP BY</span>
+              <h3>Data Analysis</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>Pandas</li><li>NumPy</li><li>Statistical Analysis</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">VISUALIZE</span>
+              <h3>BI &amp; Visualization</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>Power BI</li><li>Tableau</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">FROM</span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>MySQL</li><li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">TRANSFORM</span>
+              <h3>ETL &amp; Processing</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>Pipeline Design</li><li>Data Validation</li><li>Data Cleansing</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">DEPLOY</span>
+              <h3>Cloud Platforms</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>AWS (S3, EC2)</li><li>Azure</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">PREDICT</span>
+              <h3>ML &amp; AI</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>Scikit‑learn</li><li>Statistical Modeling</li><li>LLM Fundamentals</li><li>Model Evaluation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__index mono">COMMIT</span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-card__tags">
+              <li>Linux</li><li>Git</li><li>GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section__eyebrow mono">03 — projects</p>
+        <h2 class="section__title">Data pipelines, end to end</h2>
+        <p class="section__lede reveal">
+          Two case studies — from raw transactional exhaust to executive‑ready dashboards.
+        </p>
+
+        <div class="projects-list">
+
+          <!-- PROJECT 1 -->
+          <article class="project-card reveal">
+            <div class="project-card__meta">
+              <span class="project-card__date mono">Mar 2025 – Aug 2025</span>
+              <h3 class="project-card__title">E‑Commerce Product Performance Analysis</h3>
+              <p class="project-card__desc">
+                Analyzed 10K+ customer, order, and product records with SQL and Python to evaluate
+                customer behavior, product performance, and revenue trends across the business.
+              </p>
+
+              <ul class="project-card__bullets">
+                <li>Optimized SQL using CTEs, window functions, and joins to calculate retention, repeat‑purchase rate, AOV, and conversion rate.</li>
+                <li>Built reusable Pandas/NumPy pipelines for cleaning, validation, and feature engineering — cutting manual reporting by ~40%.</li>
+                <li>Ran RFM (Recency, Frequency, Monetary) segmentation to surface high‑value customer cohorts.</li>
+                <li>Designed interactive Tableau/Power BI dashboards with executive KPI scorecards and drill‑downs.</li>
+              </ul>
+
+              <ul class="project-card__tags">
+                <li>SQL</li><li>Python</li><li>Pandas</li><li>NumPy</li><li>Tableau</li><li>Power BI</li><li>Excel</li>
+              </ul>
+            </div>
+
+            <div class="project-card__stat">
+              <span class="project-card__stat-value mono">40%</span>
+              <span class="project-card__stat-label">less manual reporting effort</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card reveal">
+            <div class="project-card__meta">
+              <span class="project-card__date mono">Sep 2025 – Mar 2026</span>
+              <h3 class="project-card__title">Customer Intelligence Analytics Platform</h3>
+              <p class="project-card__desc">
+                Designed an end‑to‑end analytics platform transforming 50K+ raw e‑commerce
+                transactions into analytics‑ready datasets through modular ingestion, transformation,
+                feature engineering, and visualization workflows.
+              </p>
+
+              <ul class="project-card__bullets">
+                <li>Built SQL/Python pipelines with joins, aggregations, and validation to standardize transactional data.</li>
+                <li>Engineered behavioral features and an RFM‑based K‑Means segmentation model, tuned via Elbow and Silhouette analysis.</li>
+                <li>Developed a KPI framework spanning revenue, AOV, CLV, purchase frequency, and cohort performance.</li>
+                <li>Ran cohort, retention, and Pareto analysis — ~70–80% of revenue traced to a small subset of segments.</li>
+                <li>Shipped interactive Power BI dashboards with dynamic filtering by segment, geography, and time.</li>
+              </ul>
+
+              <ul class="project-card__tags">
+                <li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Plotly</li><li>Power BI</li><li>Matplotlib</li>
+              </ul>
+            </div>
+
+            <div class="project-card__stat">
+              <span class="project-card__stat-value mono">80%</span>
+              <span class="project-card__stat-label">of revenue from top segments</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY: EDUCATION + CERTIFICATIONS (chronological, order matters) ============ -->
+    <section class="section section--alt" id="journey">
+      <div class="container">
+        <p class="section__eyebrow mono">04 — journey</p>
+        <h2 class="section__title">Education &amp; Certifications</h2>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__date mono">Aug 2016 – Sep 2020</span>
+              <h3>Bachelor of Engineering, Computer Science</h3>
+              <p>JNTUH, India</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__date mono">Jan 2025 – Apr 2026</span>
+              <h3>Master of Science, Information Technology</h3>
+              <p>Belhaven University, Mississippi</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker timeline__marker--cert"></div>
+            <div class="timeline__content">
+              <span class="timeline__date mono">March 2026</span>
+              <h3>Analytical SQL for Developers</h3>
+              <p>Oracle</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker timeline__marker--cert"></div>
+            <div class="timeline__content">
+              <span class="timeline__date mono">June 2026</span>
+              <h3>Microsoft Azure Certified</h3>
+              <p>Infosys Skillsoft</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="section__eyebrow mono">05 — contact</p>
+        <h2 class="section__title">Let's build something with your data.</h2>
+        <p class="section__lede reveal">
+          Open to data analyst, BI, and analytics engineering roles. Reach out — I usually
+          reply within a day.
+        </p>
+
+        <div class="contact__grid">
+          <a class="contact__card reveal" href="mailto:viharireddy2@gmail.com">
+            <span class="contact__label mono">email</span>
+            <span class="contact__value">viharireddy2@gmail.com</span>
+          </a>
+          <a class="contact__card reveal" href="tel:+19402903394">
+            <span class="contact__label mono">phone</span>
+            <span class="contact__value">(940) 290‑3394</span>
+          </a>
+          <a class="contact__card reveal" href="#" id="linkedin-link" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label mono">linkedin</span>
+            <span class="contact__value">https://www.linkedin.com/in/viharireddy2/</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="mono">© <span id="year"></span> Vihari Reddy Aleti</p>
+      <p class="mono site-footer__built">built with html · css · js</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
